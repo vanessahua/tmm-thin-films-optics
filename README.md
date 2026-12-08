@@ -106,7 +106,7 @@ Refractive index of the last medium (n3): 1
 ## Validation
 
 | Check | Expected | Result |
-|—------|----------|--------|
+|-------|----------|--------|
 | Air → glass (n = 1.5), 0° | R = 4 %, T = 96 % | R = 4 %, T = 96 % |
 | Brewster angle, air → glass | R_p ≈ 0 at 56.31° | 56.31° |
 | Quarter-wave AR coating (n1 = 1.00, n2 = 1.38 on n3 = 1.52, 550 nm, d ≈ 99.64 nm, theta1 = 0) | R ≈ 1.26 % | R = 1.26 % |
